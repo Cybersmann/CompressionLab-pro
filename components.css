@@ -1,0 +1,227 @@
+/* Component Styles for CompressionLab Pro */
+/* Group 14 - ATAP Bauchi Computer Science Research */
+
+/* Navigation Components */
+.nav-glass {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.nav-link {
+    @apply flex items-center px-4 py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-white/10 rounded-lg transition-colors;
+}
+
+.nav-link.active {
+    @apply text-blue-600 dark:text-blue-400 bg-white/20;
+}
+
+.mobile-nav-link {
+    @apply flex items-center px-4 py-3 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-white/10 rounded-lg transition-colors;
+}
+
+.mobile-nav-link.active {
+    @apply text-blue-600 dark:text-blue-400 bg-white/20;
+}
+
+/* Card Components */
+.glass-card {
+    @apply bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border border-white/30 dark:border-gray-700/30;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.team-member-card {
+    @apply bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl border border-white/30 dark:border-gray-700/30 overflow-hidden transition-all duration-300 transform hover:scale-105 hover:-translate-y-2;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.team-member-card:hover {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    @apply relative p-6 text-center;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+}
+
+.card-body {
+    @apply p-6 pt-0;
+}
+
+.stat-card {
+    @apply bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm p-6 rounded-2xl text-center transition-all duration-300 transform hover:scale-105;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Avatar and Icon Components */
+.member-avatar {
+    @apply w-20 h-20 mx-auto mb-4 rounded-full flex items-center justify-center shadow-lg;
+}
+
+.stat-icon {
+    @apply w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center text-white;
+}
+
+/* Badge Components */
+.member-role-badge {
+    @apply inline-block px-3 py-1 rounded-full text-xs font-semibold;
+}
+
+.skill-tag {
+    @apply inline-block px-2 py-1 text-xs font-medium bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-full;
+}
+
+/* Typography Components */
+.member-name {
+    @apply text-xl font-bold text-gray-800 dark:text-white mb-2;
+}
+
+.member-id {
+    @apply text-sm font-mono font-semibold text-gray-600 dark:text-gray-400 mb-3;
+}
+
+.member-description {
+    @apply text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4;
+}
+
+.member-skills {
+    @apply flex flex-wrap gap-2;
+}
+
+.stat-number {
+    @apply text-3xl font-bold mb-2;
+}
+
+.stat-label {
+    @apply text-sm text-gray-600 dark:text-gray-400;
+}
+
+/* Form Components */
+.form-group {
+    @apply mb-6;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2;
+}
+
+.form-select {
+    @apply w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white text-base focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+.form-textarea {
+    @apply w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white text-base focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none;
+}
+
+.form-help {
+    @apply mt-2 text-xs text-gray-500 dark:text-gray-400;
+}
+
+/* Button Components */
+.btn {
+    @apply inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500;
+}
+
+.btn-outline {
+    @apply border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 focus:ring-blue-500;
+}
+
+.btn-sm {
+    @apply px-3 py-1.5 text-xs;
+}
+
+.btn-lg {
+    @apply px-6 py-3 text-base;
+}
+
+/* Modal Components */
+.modal-overlay {
+    @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50;
+}
+
+.modal-content {
+    @apply bg-white dark:bg-gray-800 rounded-lg shadow-xl max-w-md w-full mx-4;
+}
+
+.modal-body {
+    @apply p-6;
+}
+
+/* Loading Components */
+.spinner {
+    @apply border-4 border-gray-200 border-t-4 border-t-blue-600 rounded-full animate-spin;
+    width: 24px;
+    height: 24px;
+}
+
+.spinner-lg {
+    width: 32px;
+    height: 32px;
+}
+
+.progress-bar {
+    @apply bg-blue-600 rounded-full transition-all duration-300 ease-out;
+}
+
+.progress-primary {
+    @apply bg-blue-600;
+}
+
+/* Table Components */
+.table {
+    @apply w-full text-sm text-left text-gray-500 dark:text-gray-400;
+}
+
+.table-header {
+    @apply text-xs text-gray-700 dark:text-gray-400 uppercase bg-gray-50 dark:bg-gray-700;
+}
+
+.table-header th {
+    @apply px-6 py-3 font-medium;
+}
+
+/* Alert Components */
+.alert {
+    @apply p-4 rounded-lg border;
+}
+
+.alert-info {
+    @apply bg-blue-50 border-blue-200 text-blue-800 dark:bg-blue-900/20 dark:border-blue-800 dark:text-blue-300;
+}
+
+.alert-success {
+    @apply bg-green-50 border-green-200 text-green-800 dark:bg-green-900/20 dark:border-green-800 dark:text-green-300;
+}
+
+.alert-warning {
+    @apply bg-yellow-50 border-yellow-200 text-yellow-800 dark:bg-yellow-900/20 dark:border-yellow-800 dark:text-yellow-300;
+}
+
+.alert-error {
+    @apply bg-red-50 border-red-200 text-red-800 dark:bg-red-900/20 dark:border-red-800 dark:text-red-300;
+}
+
+/* Special Effects */
+.gradient-text {
+    @apply bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Responsive Utilities */
+@media (max-width: 640px) {
+    .mobile-hidden {
+        display: none;
+    }
+}
+
+@media (min-width: 641px) {
+    .mobile-only {
+        display: none;
+    }
+}
